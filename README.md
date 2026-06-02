@@ -1,4 +1,4 @@
-# Hi, I'm Richard Millner
+# Hi, I'm Richard
 
 Software Development graduate with a Bachelor of Science in Information Technology (Software Development Concentration) and a 4.0 GPA.
 
